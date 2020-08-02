@@ -1,389 +1,386 @@
-## Un numbers list:
-```
-(1)af
+#### af
 Afghanistan
-(2)al
+#### al
 Albania
-(3)dz
+#### dz
 Algeria
-(4)ad
+#### ad
 Andorra
-(5)ao
+#### ao
 Angola
-(6)ag
+#### ag
 Antigua and Barbuda
-(7)ar
+#### ar
 Argentina
-(8)am
+#### am
 Armenia
-(9)au
+#### au
 Australia
-(10)at
+#### at
 Austria
-(11)az
+#### az
 Azerbaijan
-(12)bs
+#### bs
 Bahamas
-(13)bh
+#### bh
 Bahrain
-(14)bd
+#### bd
 Bangladesh
-(15)bb
+#### bb
 Barbados
-(16)by
+#### by
 Belarus
-(17)be
+#### be
 Belgium
-(18)bz
+#### bz
 Belize
-(19)bj
+#### bj
 Benin
-(20)bt
+#### bt
 Bhutan
-(21)bo
+#### bo
 Bolivia (Plurinational State of)
-(22)ba
+#### ba
 Bosnia and Herzegovina
-(23)bw
+#### bw
 Botswana
-(24)br
+#### br
 Brazil
-(25)bn
+#### bn
 Brunei Darussalam
-(26)bg
+#### bg
 Bulgaria
-(27)bf
+#### bf
 Burkina Faso
-(28)bi
+#### bi
 Burundi
-(29)cv
+#### cv
 Cabo Verde
-(30)kh
+#### kh
 Cambodia
-(31)cm
+#### cm
 Cameroon
-(32)ca
+#### ca
 Canada
-(33)cf
+#### cf
 Central African Republic
-(34)td
+#### td
 Chad
-(35)cl
+#### cl
 Chile
-(36)cn
+#### cn
 China
-(37)co
+#### co
 Colombia
-(38)km
+#### km
 Comoros
-(39)cg
+#### cg
 Congo
-(40)cr
+#### cr
 Costa Rica
-(41)ci
+#### ci
 Côte D'Ivoire
-(42)hr
+#### hr
 Croatia
-(43)cu
+#### cu
 Cuba
-(44)cy
+#### cy
 Cyprus
-(45)cz
+#### cz
 Czech Republic
-(46)kp
+#### kp
 Democratic People's Republic of Korea
-(47)cd
+#### cd
 Democratic Republic of the Congo
-(48)dk
+#### dk
 Denmark
-(49)dj
+#### dj
 Djibouti
-(50)dm
+#### dm
 Dominica
-(51)do
+#### do
 Dominican Republic
-(52)ec
+#### ec
 Ecuador
-(53)eg
+#### eg
 Egypt
-(54)sv
+#### sv
 El Salvador
-(55)gq
+#### gq
 Equatorial Guinea
-(56)er
+#### er
 Eritrea
-(57)ee
+#### ee
 Estonia
-(58)sz
+#### sz
 Eswatini
-(59)et
+#### et
 Ethiopia
-(60)fj
+#### fj
 Fiji
-(61)fi
+#### fi
 Finland
-(62)fr
+#### fr
 France
-(63)ga
+#### ga
 Gabon
-(64)gm
+#### gm
 Gambia (Republic of The)
-(65)ge
+#### ge
 Georgia
-(66)de
+#### de
 Germany
-(67)gh
+#### gh
 Ghana
-(68)gr
+#### gr
 Greece
-(69)gd
+#### gd
 Grenada
-(70)gt
+#### gt
 Guatemala
-(71)gn
+#### gn
 Guinea
-(72)gw
+#### gw
 Guinea Bissau
-(73)gy
+#### gy
 Guyana
-(74)ht
+#### ht
 Haiti
-(75)hn
+#### hn
 Honduras
-(76)hu
+#### hu
 Hungary
-(77)is
+#### is
 Iceland
-(78)in
+#### in
 India
-(79)id
+#### id
 Indonesia
-(80)ir
+#### ir
 Iran (Islamic Republic of)
-(81)iq
+#### iq
 Iraq
-(82)ie
+#### ie
 Ireland
-(83)il
+#### il
 Israel
-(84)it
+#### it
 Italy
-(85)jm
+#### jm
 Jamaica
-(86)jp
+#### jp
 Japan
-(87)jo
+#### jo
 Jordan
-(88)kz
+#### kz
 Kazakhstan
-(89)ke
+#### ke
 Kenya
-(90)ki
+#### ki
 Kiribati
-(91)kw
+#### kw
 Kuwait
-(92)kg
+#### kg
 Kyrgyzstan
-(93)la
+#### la
 Lao People’s Democratic Republic
-(94)lv
+#### lv
 Latvia
-(95)lb
+#### lb
 Lebanon
-(96)ls
+#### ls
 Lesotho
-(97)lr
+#### lr
 Liberia
-(98)ly
+#### ly
 Libya
-(99)li
+#### li
 Liechtenstein
-(100)lt
+#### lt
 Lithuania
-(101)lu
+#### lu
 Luxembourg
-(102)mg
+#### mg
 Madagascar
-(103)mw
+#### mw
 Malawi
-(104)my
+#### my
 Malaysia
-(105)mv
+#### mv
 Maldives
-(106)ml
+#### ml
 Mali
-(107)mt
+#### mt
 Malta
-(108)mh
+#### mh
 Marshall Islands
-(109)mr
+#### mr
 Mauritania
-(110)mu
+#### mu
 Mauritius
-(111)mx
+#### mx
 Mexico
-(112)fm
+#### fm
 Micronesia (Federated States of)
-(113)mc
+#### mc
 Monaco
-(114)mn
+#### mn
 Mongolia
-(115)me
+#### me
 Montenegro
-(116)ma
+#### ma
 Morocco
-(117)mz
+#### mz
 Mozambique
-(118)mm
+#### mm
 Myanmar
-(119)na
+#### na
 Namibia
-(120)nr
+#### nr
 Nauru
-(121)np
+#### np
 Nepal
-(122)nl
+#### nl
 Netherlands
-(123)nz
+#### nz
 New Zealand
-(124)ni
+#### ni
 Nicaragua
-(125)ne
+#### ne
 Niger
-(126)ng
+#### ng
 Nigeria
-(127)mk
+#### mk
 North Macedonia
-(128)no
+#### no
 Norway
-(129)om
+#### om
 Oman
-(130)pk
+#### pk
 Pakistan
-(131)pw
+#### pw
 Palau
-(132)pa
+#### pa
 Panama
-(133)pg
+#### pg
 Papua New Guinea
-(134)py
+#### py
 Paraguay
-(135)pe
+#### pe
 Peru
-(136)ph
+#### ph
 Philippines
-(137)pl
+#### pl
 Poland
-(138)pt
+#### pt
 Portugal
-(139)qa
+#### qa
 Qatar
-(140)kr
+#### kr
 Republic of Korea
-(141)md
+#### md
 Republic of Moldova
-(142)ro
+#### ro
 Romania
-(143)ru
+#### ru
 Russian Federation
-(144)rw
+#### rw
 Rwanda
-(145)kn
+#### kn
 Saint Kitts and Nevis
-(146)lc
+#### lc
 Saint Lucia
-(147)vc
+#### vc
 Saint Vincent and the Grenadines
-(148)ws
+#### ws
 Samoa
-(149)sm
+#### sm
 San Marino
-(150)st
+#### st
 Sao Tome and Principe
-(151)sa
+#### sa
 Saudi Arabia
-(152)sn
+#### sn
 Senegal
-(153)rs
+#### rs
 Serbia
-(154)sc
+#### sc
 Seychelles
-(155)sl
+#### sl
 Sierra Leone
-(156)sg
+#### sg
 Singapore
-(157)sk
+#### sk
 Slovakia
-(158)si
+#### si
 Slovenia
-(159)sb
+#### sb
 Solomon Islands
-(160)so
+#### so
 Somalia
-(161)za
+#### za
 South Africa
-(162)ss
+#### ss
 South Sudan
-(163)es
+#### es
 Spain
-(164)lk
+#### lk
 Sri Lanka
-(165)sd
+#### sd
 Sudan
-(166)sr
+#### sr
 Suriname
-(167)se
+#### se
 Sweden
-(168)ch
+#### ch
 Switzerland
-(169)sy
+#### sy
 Syrian Arab Republic
-(170)tj
+#### tj
 Tajikistan
-(171)th
+#### th
 Thailand
-(172)tl
+#### tl
 Timor-Leste
-(173)tg
+#### tg
 Togo
-(174)to
+#### to
 Tonga
-(175)tt
+#### tt
 Trinidad and Tobago
-(176)tn
+#### tn
 Tunisia
-(177)tr
+#### tr
 Turkey
-(178)tm
+#### tm
 Turkmenistan
-(179)tv
+#### tv
 Tuvalu
-(180)ug
+#### ug
 Uganda
-(181)ua
+#### ua
 Ukraine
-(182)ae
+#### ae
 United Arab Emirates
-(183)gb
+#### gb
 United Kingdom of Great Britain and Northern Ireland
-(184)tz
+#### tz
 United Republic of Tanzania
-(185)us
+#### us
 United States of America
-(186)uy
+#### uy
 Uruguay
-(187)uz
+#### uz
 Uzbekistan
-(188)vu
+#### vu
 Vanuatu
-(189)ve
+#### ve
 Venezuela, Bolivarian Republic of
-(190)vn
+#### vn
 Viet Nam
-(191)ye
+#### ye
 Yemen
-(192)zm
+#### zm
 Zambia
-(193)zw
+#### zw
 Zimbabwe
-```
